@@ -90,7 +90,7 @@
 
     GET /topics
 
-#### 응답데이터 (List Data)
+#### 응답데이터 (List Data) <Topic>
 
 |항목|타입|설명|
 |:---|:---|:---|
@@ -125,7 +125,7 @@
 
     GET /boards
 
-#### 응답데이터 (List Data)
+#### 응답데이터 (List Data) <Board>
 
 |항목|타입|설명|
 |:---|:---|:---|
