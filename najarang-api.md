@@ -174,8 +174,6 @@
 |title|string|제목|
 |content|string|내용|
 |topicId|integer|토픽 아이디|
-|likeCount|integer|좋아요 숫자|
-|hitCount|integer|조회수 숫자|
 
 #### 응답데이터 (Single Data)
 
