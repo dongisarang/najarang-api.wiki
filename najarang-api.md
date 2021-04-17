@@ -10,8 +10,8 @@
 
 |항목|타입|설명|
 |:---|:---|:---|
-|size|integer|목록 조회시 가져올 데이터 개수(defulat: 20)|
-|page|integer|시작 페이지(defulat: 0)|
+|size|integer|목록 조회시 가져올 데이터 개수(defulat: 10)|
+|page|integer|시작 페이지(defulat: 1)|
 
 #### 응답데이터
 
