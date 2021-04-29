@@ -176,7 +176,6 @@
 
 |항목|타입|설명|
 |:---|:---|:---|
-|id|integer|board 고유 id. 필수|
 |title|string|제목|
 |content|string|내용|
 |topicId|integer|토픽 아이디|
