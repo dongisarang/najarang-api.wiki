@@ -111,6 +111,7 @@
 |title|integer|제목|
 |content|string|내용|
 |topicId|integer|토픽 아이디|
+|files|MultipartFile[]|이미지들|
 
 #### 응답데이터 (Single Data)
 
@@ -144,6 +145,7 @@
 |topic|Topic|토픽 정보|
 |likeCount|integer|좋아요 숫자|
 |hitCount|integer|조회수 숫자|
+|imageUrls|string[]|이미지 문자열 배열|
 -------------
 ### - 게시물 단건 조회
 
@@ -164,7 +166,7 @@
 |topic|Topic|토픽 정보|
 |likeCount|integer|좋아요 숫자|
 |hitCount|integer|조회수 숫자|
-
+|imageUrls|string[]|이미지 문자열 배열|
 -------------
 ### - 게시물 수정
 
@@ -193,6 +195,10 @@
 |topic|Topic|토픽 정보|
 |likeCount|integer|좋아요 숫자|
 |hitCount|integer|조회수 숫자|
+|imageUrls|string[]|이미지 문자열 배열|
+
+<br>
+※ 수정시 이미지 수정은 안됨 TODO
 
 -------------
 ### - 게시물 삭제
