@@ -102,7 +102,7 @@
 
 <br>
 
-    POST /board
+    POST /boards
 
 #### 요청데이터
 
@@ -151,7 +151,7 @@
 
 <br>
 
-    GET /board/{board_id}
+    GET /boards/{board_id}
 
 #### 응답데이터 (Single Data)
 
@@ -172,7 +172,7 @@
 
 <br>
 
-    PUT /board/{board_id}
+    PUT /boards/{board_id}
 
 #### 요청데이터
 
@@ -205,6 +205,83 @@
 
 <br>
 
-    DELETE /board/{board_id}
+    DELETE /boards/{board_id}
+
+#### 응답데이터 (Common Data)
+
+-------------
+### - 댓글 생성
+
+<br>
+
+    POST /comments
+
+#### 요청데이터
+
+|항목|타입|설명|
+|:---|:---|:---|
+|content|string|내용|
+|boardId|integer|게시글 아이디|
+
+#### 응답데이터 (Single Data)
+
+|항목|타입|설명|
+|:---|:---|:---|
+|result|Comment|삽입된 객체|
+
+-------------
+### - 댓글 리스트 조회
+
+<br>
+
+    GET /comments
+
+#### 파라미터
+
+|항목|타입|설명|필수|
+|:---|:---|:---|:---|
+|boardId|long|게시글 아이디|x|
+
+#### 응답데이터 (List Data)
+
+|항목|타입|설명|
+|:---|:---|:---|
+|created|string|생성일|
+|modified|string|수정일|
+|id|integer|comment 고유 id|
+|content|string|내용|
+|user|User|유저 정보|
+|boardId|long|게시글 아이디|
+
+-------------
+### - 댓글 수정
+
+<br>
+
+    PUT /comments/{comment_id}
+
+#### 요청데이터
+
+|항목|타입|설명|
+|:---|:---|:---|
+|content|string|내용|
+
+#### 응답데이터 (Single Data)
+
+|항목|타입|설명|
+|:---|:---|:---|
+|created|string|생성일|
+|modified|string|수정일|
+|id|integer|board 고유 id|
+|content|string|내용|
+|user|User|유저 정보|
+|boardId|long|게시글 아이디|
+
+-------------
+### - 댓글 삭제
+
+<br>
+
+    DELETE /comments/{comment_id}
 
 #### 응답데이터 (Common Data)
