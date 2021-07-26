@@ -50,7 +50,7 @@
 
 <br>
 
-    POST /signin
+    POST /sign-in
 
 #### 요청데이터
 
@@ -59,18 +59,14 @@
 |email|string|이메일|
 |provider|string|로그인 플랫폼 타입|
 
-#### 응답데이터 (Single Data)
-
-|항목|타입|설명|
-|:---|:---|:---|
-|result|string|액세스 토큰|
+#### 응답데이터 (Common Data)
 
 -------------
 ### - 회원가입
 
 <br>
 
-    POST /signup
+    POST /sign-up
 
 #### 요청데이터
 
@@ -79,7 +75,7 @@
 |email|string|이메일|
 |provider|string|로그인 플랫폼 타입|
 |nickname|string|닉네임|
-|interestedTopic|string|관심있는 토픽. ex) [{"id":1, "name": "운동"}]|
+|topicList|number[]|관심있는 토픽. ex) [1,2,3]|
 
 #### 응답데이터 (Common Data)
 
@@ -164,7 +160,6 @@
 |content|string|내용|
 |user|User|유저 정보|
 |topic|Topic|토픽 정보|
-|likeCount|integer|좋아요 숫자|
 |hitCount|integer|조회수 숫자|
 |imageUrls|string[]|이미지 문자열 배열|
 -------------
@@ -251,7 +246,7 @@
 |id|integer|comment 고유 id|
 |content|string|내용|
 |user|User|유저 정보|
-|boardId|long|게시글 아이디|
+|board|Board|게시글|
 
 -------------
 ### - 댓글 수정
@@ -275,7 +270,7 @@
 |id|integer|board 고유 id|
 |content|string|내용|
 |user|User|유저 정보|
-|boardId|long|게시글 아이디|
+|board|Board|게시글|
 
 -------------
 ### - 댓글 삭제
